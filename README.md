@@ -3,6 +3,9 @@
 Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. Prabu Siliwangi No. 07, Cigedang, Luragung, Kuningan, Jawa Barat.
 
 - **40 bab cerita (v7.0)**, termasuk event Rajab, Isra Mi'raj, Nisfu Sya'ban, Ramadhan, Lailatul Qadar, Zakat Fitrah, Idul Fitri, dan Idul Adha. Bonus 100 poin bila bab event ditamatkan di bulan Hijriah aslinya
+- **v8.2 Waktu nyata:** jam WIB dan jadwal sholat realtime untuk Cigedang, Luragung, Kuningan (Kemenag: Subuh 20°, Isya 18°, ihtiyath 2 menit). Saat waktu sholat masuk ada pengingat adzan; datang ke Masjid (No. 6) dalam 45 menit pertama mendapat pahala berjamaah (+10 poin dan EXP). Pagi, senja, dan malam di pondok mengikuti jam (Menu > Atur > Waktu nyata)
+- **v8.2 Tempat sesuai denah:** 23 tempat bernomor tampil di peta (gedung kecil, lapangan, gerbang, papan nama), di peta kecil, daftar *Nomor Tempat* di Menu > Peta, dan lokasi kamu di layar ("No. 6 · Masjid NURUL HAYAH 4")
+- **v8.2 Musuh lebih wajar:** di halaman pondok musuh hanya muncul di rumput tinggi, paling cepat setelah 10 langkah di rumput, lalu peluangnya naik pelan; jalan setapak, lapangan, dan sesaat setelah keluar ruangan aman
 - **v8.1:** nama game menjadi **SantriQuest2D** (layar judul, ikon HP, web, berkas APK). Id aplikasi, alamat web, dan simpanan tetap, jadi APK v8.1 langsung memperbarui versi lama
 - **v8.0 Peta baru:** Halaman Pondok dan Sekolah SMP-SMA jadi satu peta sesuai denah NURUL HAYAH 4 (23 gedung, nomor sama dengan denah)
 - **v8.0 Gerak analog:** joystick di layar HP (atau WASD/panah), masuk dan keluar ruangan langsung tanpa layar loading
@@ -32,7 +35,7 @@ Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. P
 - Simpanan cerita (slot) disimpan di perangkat/browser masing-masing, tidak ikut pindah antara web dan APK.
 
 
-**[⬇ Unduh SantriQuest2D_v8.1.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.1.apk)**
+**[⬇ Unduh SantriQuest2D_v8.2.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.2.apk)**
 
 Buka berkasnya di HP Android (5.0 ke atas). Izinkan "Instal aplikasi tidak dikenal" bila diminta.
 
@@ -61,6 +64,10 @@ Batas paket Spark: 100 sambungan serentak.
 
 ![Layar judul SantriQuest2D v8.1](docs/Pratinjau_Judul_v81.png)
 
+![Nomor tempat sesuai denah dan jam sholat v8.2](docs/Pratinjau_Tempat_v82.png)
+
+![Peta kecil bernomor v8.2](docs/Pratinjau_Peta_v82.png)
+
 ## SantriQuest 3D (persiapan)
 
 Folder [`santriquest-3d/`](santriquest-3d/) berisi prototipe peta 3D yang sudah tersambung ke server yang sama: pemain 3D dan santri 2D saling terlihat di Halaman Pondok. Rancangan lengkap: [`santriquest-3d/RANCANGAN.md`](santriquest-3d/RANCANGAN.md).
@@ -86,6 +93,7 @@ Folder [`santriquest-3d/`](santriquest-3d/) berisi prototipe peta 3D yang sudah 
 | `unduh/` | APK siap pasang |
 | `android/` | Pembungkus APK (WebView) dan skrip `build.sh` |
 | `tools/v6/` | Kode tambahan v6.0 (Misi Guru, tampilan kartun) |
+| `tools/v82/` | Waktu nyata, jadwal sholat, nomor tempat, musuh lebih wajar (`patch82.py` + `v82_waktu.js`) |
 | `tools/v81/` | Ganti nama ke SantriQuest2D (`ganti_nama_2d.py`) |
 | `tools/v8/` | Peta baru (`gen_map.py` dari `layout_NURUL_HAYAH_4.json`), gerak analog, realtime, Mode Guru, Panel Admin, aturan server v8 |
 | `santriquest-3d/` | Prototipe SantriQuest 3D dan rancangannya |
