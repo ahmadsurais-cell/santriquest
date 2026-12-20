@@ -30,7 +30,7 @@ ganti('</style>', '''/* versi web */
 #webTip{position:absolute;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);max-width:min(92vw,520px);background:rgba(0,0,0,.82);color:#fff;font:14px/1.4 system-ui,sans-serif;padding:10px 14px;border-radius:12px;z-index:6;display:none;text-align:center}
 </style>''')
 
-ganti('SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan</div>', '''SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan<div id="webBar"><button id="wbPasang" hidden>📲 Pasang di HP</button><button id="wbLayar" hidden>⛶ Layar penuh</button><a id="wbApk" href="https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.3.apk" hidden>⬇ Unduh APK</a></div></div>''')
+ganti('SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan</div>', '''SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan<div id="webBar"><button id="wbPasang" hidden>📲 Pasang di HP</button><button id="wbLayar" hidden>⛶ Layar penuh</button><a id="wbApk" href="https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.4.apk" hidden>⬇ Unduh APK</a></div></div>''')
 ganti('<div id="title" class="overlay">', '<div id="title" class="overlay">\n <div id="webTip"></div>')
 
 ganti('</body>', '''<script>
