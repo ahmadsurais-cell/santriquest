@@ -9,5 +9,5 @@ javac -nowarn --release 8 -cp $AJ -d out/cls $(find src -name '*.java')
 dalvik-exchange --dex --min-sdk-version=21 --output=out/dex/classes.dex out/cls
 aapt package -f -M AndroidManifest.xml -S res -A assets -I $AJ -F out/a.apk out/dex
 zipalign -f -p 4 out/a.apk out/b.apk
-apksigner sign --ks keys/kunci-petualangan-santri.p12 --ks-type PKCS12 --ks-key-alias santri --ks-pass "pass:$SANDI" --min-sdk-version 21 --out "SantriQuest_v$V.apk" out/b.apk
+apksigner sign --ks keys/kunci-petualangan-santri.p12 --ks-type PKCS12 --ks-key-alias santri --ks-pass "pass:$SANDI" --min-sdk-version 21 --out "SantriQuest2D_v$V.apk" out/b.apk
 rm -rf out *.idsig; ls -l *.apk

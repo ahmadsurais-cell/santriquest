@@ -25,7 +25,7 @@ const NET3D = (function () {
     es.addEventListener('put', e => { const d = JSON.parse(e.data); setAt(d.path, d.data); st.on = true; });
     es.addEventListener('patch', e => { const d = JSON.parse(e.data); Object.keys(d.data || {}).forEach(k => setAt(d.path + '/' + k, d.data[k])); });
     es.onerror = () => { st.on = false; };
-    toast('Tersambung ke ruang ' + code + ' (main bareng dengan SantriQuest 2D)');
+    toast('Tersambung ke ruang ' + code + ' (main bareng dengan SantriQuest2D)');
   }
   function labelSprite(text, gold) {
     const t = signTex(text, gold ? '#F5B301' : 'rgba(14,122,79,.92)', gold ? '#1b1b1b' : '#ffffff', 256, 48);

@@ -1,13 +1,13 @@
 # Rancangan SantriQuest 3D
 
-Proyek lanjutan dari **SantriQuest 2D v8.0** untuk SMP-SMA NURUL HAYAH 4, Jl. Prabu Siliwangi No.07 Cigedang, Luragung, Kuningan, Jawa Barat 45581.
+Proyek lanjutan dari **SantriQuest2D v8.0** untuk SMP-SMA NURUL HAYAH 4, Jl. Prabu Siliwangi No.07 Cigedang, Luragung, Kuningan, Jawa Barat 45581.
 Prinsipnya: **satu peta, satu server, satu cerita**. Versi 3D bukan game terpisah, tetapi "jendela lain" ke dunia yang sama dengan versi 2D, sehingga santri yang memakai HP lama tetap bisa main 2D bersama teman yang main 3D.
 
 ## 1. Yang sudah ada (prototipe di folder ini)
 
 | Berkas | Isi |
 |---|---|
-| `index.html` | Peta 3D low-poly (Three.js, satu file, tanpa instalasi) + modul `NET3D` untuk main bareng realtime dengan SantriQuest 2D |
+| `index.html` | Peta 3D low-poly (Three.js, satu file, tanpa instalasi) + modul `NET3D` untuk main bareng realtime dengan SantriQuest2D |
 | `layout_NURUL_HAYAH_4.json` | Tata letak gedung, jalan, pagar, kebun pisang, pohon. Sumber yang sama dipakai untuk membuat peta ubin 2D (`tools/v8/gen_map.py`) |
 
 Sudah diuji dengan server tiruan Firebase: santri 2D di Halaman Pondok terlihat berjalan di peta 3D, dan pemain 3D terlihat di layar santri 2D.
@@ -54,4 +54,4 @@ Catatan: tombol *Ubah Tata Letak* di peta 3D bisa menggeser gedung. Hasilnya har
 
 ## 5. Syarat perangkat
 
-WebGL 1, RAM ≥ 3 GB, Android 8 ke atas. HP yang lebih lemah tetap memakai SantriQuest 2D, dan tetap bisa main bareng.
+WebGL 1, RAM ≥ 3 GB, Android 8 ke atas. HP yang lebih lemah tetap memakai SantriQuest2D, dan tetap bisa main bareng.
