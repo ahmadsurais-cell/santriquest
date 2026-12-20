@@ -1,0 +1,20 @@
+{
+  "name": "SantriQuest - Petualangan Santri NURUL HAYAH 4",
+  "short_name": "SantriQuest",
+  "description": "Game petualangan santri SMP-SMA NURUL HAYAH 4 Cigedang, Luragung, Kuningan.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0d1b12",
+  "theme_color": "#0E7A4F",
+  "lang": "id",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
