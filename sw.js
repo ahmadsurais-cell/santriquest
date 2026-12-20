@@ -1,6 +1,6 @@
 // SantriQuest2D web: simpan game agar tetap bisa dibuka tanpa internet.
 // Halaman diambil dari jaringan dulu (supaya versi baru langsung terpakai), cadangan dari simpanan.
-const SIMPANAN = 'santriquest-v8.2-web1';
+const SIMPANAN = 'santriquest-v8.3-web1';
 const BERKAS = ['./', 'index.html', 'manifest.webmanifest', 'ikon-192.png', 'ikon-512.png', 'ikon-maskable-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(SIMPANAN).then(c => c.addAll(BERKAS)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
