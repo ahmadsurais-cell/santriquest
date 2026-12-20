@@ -3,6 +3,7 @@
 Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. Prabu Siliwangi No. 07, Cigedang, Luragung, Kuningan, Jawa Barat.
 
 - **40 bab cerita (v7.0)**, termasuk event Rajab, Isra Mi'raj, Nisfu Sya'ban, Ramadhan, Lailatul Qadar, Zakat Fitrah, Idul Fitri, dan Idul Adha. Bonus 100 poin bila bab event ditamatkan di bulan Hijriah aslinya
+- **v8.4:** Gudang (No. 23) dibuat simetris dengan pintu di tengah dan bisa dimasuki (rak dan lemari perlengkapan pondok). Semua gedung kini simetris: tiang di kedua tepi, jendela dan pintu di tengah
 - **v8.3:** Ruang Kelas Diniyah (No. 21) kini bisa dimasuki, terpisah dari Ruang Kelas Diniyah 2 (No. 18)
 - **v8.2 Waktu nyata:** jam WIB dan jadwal sholat realtime untuk Cigedang, Luragung, Kuningan (Kemenag: Subuh 20°, Isya 18°, ihtiyath 2 menit). Saat waktu sholat masuk ada pengingat adzan; datang ke Masjid (No. 6) dalam 45 menit pertama mendapat pahala berjamaah (+10 poin dan EXP). Pagi, senja, dan malam di pondok mengikuti jam (Menu > Atur > Waktu nyata)
 - **v8.2 Tempat sesuai denah:** 23 tempat bernomor tampil di peta (gedung kecil, lapangan, gerbang, papan nama), di peta kecil, daftar *Nomor Tempat* di Menu > Peta, dan lokasi kamu di layar ("No. 6 · Masjid NURUL HAYAH 4")
@@ -36,7 +37,7 @@ Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. P
 - Simpanan cerita (slot) disimpan di perangkat/browser masing-masing, tidak ikut pindah antara web dan APK.
 
 
-**[⬇ Unduh SantriQuest2D_v8.3.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.3.apk)**
+**[⬇ Unduh SantriQuest2D_v8.4.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.4.apk)**
 
 Buka berkasnya di HP Android (5.0 ke atas). Izinkan "Instal aplikasi tidak dikenal" bila diminta.
 
@@ -94,6 +95,7 @@ Folder [`santriquest-3d/`](santriquest-3d/) berisi prototipe peta 3D yang sudah 
 | `unduh/` | APK siap pasang |
 | `android/` | Pembungkus APK (WebView) dan skrip `build.sh` |
 | `tools/v6/` | Kode tambahan v6.0 (Misi Guru, tampilan kartun) |
+| `tools/v84/` | Gudang simetris dan bisa dimasuki, gedung simetris (`patch84.py`) |
 | `tools/v83/` | Pintu dan ruang dalam Ruang Kelas Diniyah No. 21 (`patch83.py`) |
 | `tools/v82/` | Waktu nyata, jadwal sholat, nomor tempat, musuh lebih wajar (`patch82.py` + `v82_waktu.js`) |
 | `tools/v81/` | Ganti nama ke SantriQuest2D (`ganti_nama_2d.py`) |
