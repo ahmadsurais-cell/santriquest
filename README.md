@@ -1,8 +1,9 @@
-# SantriQuest (Petualangan Santri)
+# SantriQuest2D (Petualangan Santri)
 
 Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. Prabu Siliwangi No. 07, Cigedang, Luragung, Kuningan, Jawa Barat.
 
 - **40 bab cerita (v7.0)**, termasuk event Rajab, Isra Mi'raj, Nisfu Sya'ban, Ramadhan, Lailatul Qadar, Zakat Fitrah, Idul Fitri, dan Idul Adha. Bonus 100 poin bila bab event ditamatkan di bulan Hijriah aslinya
+- **v8.1:** nama game menjadi **SantriQuest2D** (layar judul, ikon HP, web, berkas APK). Id aplikasi, alamat web, dan simpanan tetap, jadi APK v8.1 langsung memperbarui versi lama
 - **v8.0 Peta baru:** Halaman Pondok dan Sekolah SMP-SMA jadi satu peta sesuai denah NURUL HAYAH 4 (23 gedung, nomor sama dengan denah)
 - **v8.0 Gerak analog:** joystick di layar HP (atau WASD/panah), masuk dan keluar ruangan langsung tanpa layar loading
 - **v8.0 Realtime:** semua santri otomatis masuk ruang umum **NUHA4** dan saling melihat bergerak halus (bisa dimatikan di Menu > Bareng)
@@ -22,16 +23,16 @@ Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. P
 
 ## Main lewat web (tanpa instal)
 
-**[▶ Buka SantriQuest di browser](https://ahmadsurais-cell.github.io/santriquest/)** · prototipe 3D: [santriquest-3d](https://ahmadsurais-cell.github.io/santriquest/santriquest-3d/)
+**[▶ Buka SantriQuest2D di browser](https://ahmadsurais-cell.github.io/santriquest/)** · prototipe 3D: [santriquest-3d](https://ahmadsurais-cell.github.io/santriquest/santriquest-3d/)
 
 - Jalan di Chrome HP Android, tablet, iPhone/iPad (Safari), dan laptop.
-- **Pasang seperti aplikasi:** tombol **📲 Pasang di HP** di layar judul (atau menu ⋮ > *Instal aplikasi*). Ikon SantriQuest muncul di layar utama, terbuka layar penuh dan mendatar.
+- **Pasang seperti aplikasi:** tombol **📲 Pasang di HP** di layar judul (atau menu ⋮ > *Instal aplikasi*). Ikon SantriQuest2D muncul di layar utama, terbuka layar penuh dan mendatar.
 - Setelah sekali dibuka, game tetap bisa dimainkan tanpa internet (mode cerita). Main bareng, Misi Guru, dan Mode Guru butuh internet.
 - **Terhubung dengan APK:** web dan APK memakai server Firebase yang sama, jadi santri yang main lewat web dan lewat APK saling terlihat di ruang NUHA4, mengerjakan Misi Guru yang sama, dan guru bisa masuk dari mana saja.
 - Simpanan cerita (slot) disimpan di perangkat/browser masing-masing, tidak ikut pindah antara web dan APK.
 
 
-**[⬇ Unduh SantriQuest_v8.0.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest_v8.0.apk)**
+**[⬇ Unduh SantriQuest2D_v8.1.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.1.apk)**
 
 Buka berkasnya di HP Android (5.0 ke atas). Izinkan "Instal aplikasi tidak dikenal" bila diminta.
 
@@ -47,7 +48,7 @@ Untuk laptop, buka `index.html` di Chrome.
 ## Mode Guru dan Panel Admin (v8.0)
 
 1. Di layar judul tekan **Masuk Guru / Mudir 'Am**, masuk dengan email dan sandi.
-2. **🎮 Masuk ke SantriQuest:** pilih Ustadz/Ustadzah dan kode ruang (bawaan NUHA4). Tombol 🎓 di layar membuka Panel Guru: pengumuman, panggil santri, kuis kilat (+10 poin), beri poin, dan keluarkan pemain.
+2. **🎮 Masuk ke SantriQuest2D:** pilih Ustadz/Ustadzah dan kode ruang (bawaan NUHA4). Tombol 🎓 di layar membuka Panel Guru: pengumuman, panggil santri, kuis kilat (+10 poin), beri poin, dan keluarkan pemain.
 3. **🛡 Panel Admin** (peran `admin` atau `mudir`): setujui guru yang mendaftar, ubah peran, pantau dan bersihkan ruang online, tulis pengumuman layar judul, lihat statistik.
 
 **Aturan server v8 sudah terpasang** di Firebase (19 Des 2026). Bila `database.rules.json` berubah, salin isinya ke Firebase Console > Realtime Database > Rules > Publish.
@@ -57,6 +58,8 @@ Batas paket Spark: 100 sambungan serentak.
 ![Peta baru v8.0](docs/Pratinjau_Peta_v8.png)
 
 ![Main realtime v8.0](docs/Pratinjau_v8.png)
+
+![Layar judul SantriQuest2D v8.1](docs/Pratinjau_Judul_v81.png)
 
 ## SantriQuest 3D (persiapan)
 
@@ -83,6 +86,7 @@ Folder [`santriquest-3d/`](santriquest-3d/) berisi prototipe peta 3D yang sudah 
 | `unduh/` | APK siap pasang |
 | `android/` | Pembungkus APK (WebView) dan skrip `build.sh` |
 | `tools/v6/` | Kode tambahan v6.0 (Misi Guru, tampilan kartun) |
+| `tools/v81/` | Ganti nama ke SantriQuest2D (`ganti_nama_2d.py`) |
 | `tools/v8/` | Peta baru (`gen_map.py` dari `layout_NURUL_HAYAH_4.json`), gerak analog, realtime, Mode Guru, Panel Admin, aturan server v8 |
 | `santriquest-3d/` | Prototipe SantriQuest 3D dan rancangannya |
 | `tools/v7/` | Kode tambahan v7.0 dan v7.1 (Bab 16–40, kebun, kolam, bank soal, slot, cadar, tokoh baru) |

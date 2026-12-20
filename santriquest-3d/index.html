@@ -92,7 +92,7 @@
       <li><b>Menuju tempat:</b> ketuk tanah di layar kanan, atau klik dengan mouse.</li>
       <li><b>Zoom:</b> cubit dua jari atau roda mouse.</li>
       <li><b>Peta Atas:</b> lihat seluruh pondok. Di sana ada tombol <b>Ubah Tata Letak</b> untuk menggeser dan memutar gedung.</li>
-      <li><b>Main bareng:</b> santri dan ustadz yang sedang main SantriQuest 2D di Halaman Pondok (ruang NUHA4) muncul di sini secara langsung, dan Anda terlihat di layar mereka. Ganti ruang dengan <b>?ruang=KODE</b>, nama dengan <b>?nama=NamaAnda</b>.</li>
+      <li><b>Main bareng:</b> santri dan ustadz yang sedang main SantriQuest2D di Halaman Pondok (ruang NUHA4) muncul di sini secara langsung, dan Anda terlihat di layar mereka. Ganti ruang dengan <b>?ruang=KODE</b>, nama dengan <b>?nama=NamaAnda</b>.</li>
     </ul>
     <div class="note">Urutan dan bentuk gedung disusun dari video keliling pondok (3:54). Jarak dan arah masih perkiraan. Label abu-abu bergaris putus artinya nama gedung belum pasti. Geseran Anda tersimpan di HP ini, dan tombol Salin Tata Letak menyalinnya untuk dikirim ke Claude.</div>
     <p style="text-align:center;margin:14px 0 2px"><button id="b-start" class="pri" style="padding:12px 28px;font-size:15px">Mulai Jelajah</button></p>
@@ -1221,7 +1221,7 @@ const NET3D = (function () {
     es.addEventListener('put', e => { const d = JSON.parse(e.data); setAt(d.path, d.data); st.on = true; });
     es.addEventListener('patch', e => { const d = JSON.parse(e.data); Object.keys(d.data || {}).forEach(k => setAt(d.path + '/' + k, d.data[k])); });
     es.onerror = () => { st.on = false; };
-    toast('Tersambung ke ruang ' + code + ' (main bareng dengan SantriQuest 2D)');
+    toast('Tersambung ke ruang ' + code + ' (main bareng dengan SantriQuest2D)');
   }
   function labelSprite(text, gold) {
     const t = signTex(text, gold ? '#F5B301' : 'rgba(14,122,79,.92)', gold ? '#1b1b1b' : '#ffffff', 256, 48);

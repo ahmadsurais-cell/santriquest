@@ -1,4 +1,4 @@
-# Versi web SantriQuest: manifest PWA, service worker, tombol Pasang / Unduh APK / Layar penuh.
+# Versi web SantriQuest2D: manifest PWA, service worker, tombol Pasang / Unduh APK / Layar penuh.
 # Aman untuk APK: semua kode web hanya jalan bila halaman dibuka lewat http(s), bukan file://.
 # Pakai: python3 tools/web/patch_web.py index.html
 import sys
@@ -17,8 +17,8 @@ ganti('<title>', '''<link rel="manifest" href="manifest.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="SantriQuest">
-<meta name="description" content="SantriQuest: game petualangan santri SMP-SMA NURUL HAYAH 4 Cigedang, Luragung, Kuningan. Main langsung di browser HP, tablet, dan laptop.">
+<meta name="apple-mobile-web-app-title" content="SantriQuest2D">
+<meta name="description" content="SantriQuest2D: game petualangan santri SMP-SMA NURUL HAYAH 4 Cigedang, Luragung, Kuningan. Main langsung di browser HP, tablet, dan laptop.">
 <title>''')
 
 ganti('</style>', '''/* versi web */
@@ -30,7 +30,7 @@ ganti('</style>', '''/* versi web */
 #webTip{position:absolute;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);max-width:min(92vw,520px);background:rgba(0,0,0,.82);color:#fff;font:14px/1.4 system-ui,sans-serif;padding:10px 14px;border-radius:12px;z-index:6;display:none;text-align:center}
 </style>''')
 
-ganti('SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan</div>', '''SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan<div id="webBar"><button id="wbPasang" hidden>📲 Pasang di HP</button><button id="wbLayar" hidden>⛶ Layar penuh</button><a id="wbApk" href="https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest_v8.0.apk" hidden>⬇ Unduh APK</a></div></div>''')
+ganti('SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan</div>', '''SMP-SMA NURUL HAYAH 4 · Cigedang, Luragung, Kuningan<div id="webBar"><button id="wbPasang" hidden>📲 Pasang di HP</button><button id="wbLayar" hidden>⛶ Layar penuh</button><a id="wbApk" href="https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.1.apk" hidden>⬇ Unduh APK</a></div></div>''')
 ganti('<div id="title" class="overlay">', '<div id="title" class="overlay">\n <div id="webTip"></div>')
 
 ganti('</body>', '''<script>
@@ -51,7 +51,7 @@ ganti('</body>', '''<script>
   if (sentuh && document.documentElement.requestFullscreen) bLayar.hidden = false;
   let tawaran = null;
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); tawaran = e; bPasang.hidden = false; });
-  addEventListener('appinstalled', () => { bPasang.hidden = true; kabar('SantriQuest sudah terpasang. Buka dari ikon di layar HP.'); });
+  addEventListener('appinstalled', () => { bPasang.hidden = true; kabar('SantriQuest2D sudah terpasang. Buka dari ikon di layar HP.'); });
   if (ios) bPasang.hidden = false;
   bPasang.onclick = async () => {
     if (tawaran) { tawaran.prompt(); await tawaran.userChoice.catch(() => {}); tawaran = null; bPasang.hidden = true; return; }
