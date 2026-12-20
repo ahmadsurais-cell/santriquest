@@ -20,7 +20,16 @@ Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. P
 - 3 slot simpanan: pilih slot lalu Lanjutkan, pindah cerita lewat Menu > Atur > Ganti slot
 - Tampilan landscape, tombol layar untuk HP
 
-## Unduh
+## Main lewat web (tanpa instal)
+
+**[▶ Buka SantriQuest di browser](https://ahmadsurais-cell.github.io/santriquest/)** · prototipe 3D: [santriquest-3d](https://ahmadsurais-cell.github.io/santriquest/santriquest-3d/)
+
+- Jalan di Chrome HP Android, tablet, iPhone/iPad (Safari), dan laptop.
+- **Pasang seperti aplikasi:** tombol **📲 Pasang di HP** di layar judul (atau menu ⋮ > *Instal aplikasi*). Ikon SantriQuest muncul di layar utama, terbuka layar penuh dan mendatar.
+- Setelah sekali dibuka, game tetap bisa dimainkan tanpa internet (mode cerita). Main bareng, Misi Guru, dan Mode Guru butuh internet.
+- **Terhubung dengan APK:** web dan APK memakai server Firebase yang sama, jadi santri yang main lewat web dan lewat APK saling terlihat di ruang NUHA4, mengerjakan Misi Guru yang sama, dan guru bisa masuk dari mana saja.
+- Simpanan cerita (slot) disimpan di perangkat/browser masing-masing, tidak ikut pindah antara web dan APK.
+
 
 **[⬇ Unduh SantriQuest_v8.0.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest_v8.0.apk)**
 
