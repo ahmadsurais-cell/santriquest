@@ -1,5 +1,9 @@
 # SantriQuest2D (Petualangan Santri)
 
+## [▶ MAIN SEKARANG](https://ahmadsurais-cell.github.io/santriquest2dnuha4/)
+
+Buka tautan di atas di HP atau laptop, lalu tekan **▶ Main Sekarang**. Tanpa instal dan tanpa daftar.
+
 Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. Prabu Siliwangi No. 07, Cigedang, Luragung, Kuningan, Jawa Barat.
 
 - **40 bab cerita (v7.0)**, termasuk event Rajab, Isra Mi'raj, Nisfu Sya'ban, Ramadhan, Lailatul Qadar, Zakat Fitrah, Idul Fitri, dan Idul Adha. Bonus 100 poin bila bab event ditamatkan di bulan Hijriah aslinya
@@ -28,7 +32,7 @@ Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. P
 
 ## Main lewat web (tanpa instal)
 
-**[▶ Buka SantriQuest2D di browser](https://ahmadsurais-cell.github.io/santriquest/)** · prototipe 3D: [santriquest-3d](https://ahmadsurais-cell.github.io/santriquest/santriquest-3d/)
+**[▶ Buka SantriQuest2D di browser](https://ahmadsurais-cell.github.io/santriquest2dnuha4/)** · prototipe 3D: [santriquest-3d](https://ahmadsurais-cell.github.io/santriquest2dnuha4/santriquest-3d/)
 
 - Jalan di Chrome HP Android, tablet, iPhone/iPad (Safari), dan laptop.
 - **Pasang seperti aplikasi:** tombol **📲 Pasang di HP** di layar judul (atau menu ⋮ > *Instal aplikasi*). Ikon SantriQuest2D muncul di layar utama, terbuka layar penuh dan mendatar.
@@ -37,7 +41,7 @@ Game petualangan RPG santri di Pondok Pesantren dan SMP-SMA NURUL HAYAH 4, Jl. P
 - Simpanan cerita (slot) disimpan di perangkat/browser masing-masing, tidak ikut pindah antara web dan APK.
 
 
-**[⬇ Unduh SantriQuest2D_v8.4.apk](https://github.com/ahmadsurais-cell/santriquest/raw/main/unduh/SantriQuest2D_v8.4.apk)**
+**[⬇ Unduh SantriQuest2D_v8.4.apk](https://github.com/ahmadsurais-cell/santriquest2dnuha4/raw/main/unduh/SantriQuest2D_v8.4.apk)**
 
 Buka berkasnya di HP Android (5.0 ke atas). Izinkan "Instal aplikasi tidak dikenal" bila diminta.
 
